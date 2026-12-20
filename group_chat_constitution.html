@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2d">
+<title>Group Chat Constitution</title>
+<style>
+:root{--navy:#101b2d;--navy2:#172740;--gold:#d8b56d;--paper:#f5f1e8;--ink:#202a38;--muted:#687386;--line:#e5dfd2;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7}
+header{background:linear-gradient(135deg,var(--navy),#203957);color:white;padding:22px max(24px,calc((100% - 1120px)/2));border-bottom:3px solid var(--gold)}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:Arial,sans-serif;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:#e7d5ad;font-weight:700}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font:600 .8rem Arial,sans-serif;color:#e9edf4;text-decoration:none;letter-spacing:.04em}
+nav a:hover{color:var(--gold)}
+.hero{background:var(--navy);color:white;text-align:center;padding:78px 22px 72px;border-bottom:1px solid #34445a}
+.eyebrow{font:700 .72rem Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin:17px 0 14px;font-weight:normal}
+.hero p{font:1rem/1.7 Arial,sans-serif;color:#cbd4df;max-width:620px;margin:0 auto}
+.seal{width:66px;height:66px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 22px;color:var(--gold);font-size:1.8rem}
+main{max-width:1000px;margin:0 auto;padding:50px 24px 80px}
+.intro{max-width:760px;margin:0 auto 42px;text-align:center}
+.intro h2{font-size:1.7rem;font-weight:normal;margin:0 0 8px}
+.intro p{color:var(--muted);margin:0}
+.article{background:var(--white);border:1px solid var(--line);border-radius:10px;margin:0 0 16px;overflow:hidden;box-shadow:0 5px 18px rgba(20,30,45,.035)}
+.article summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:22px 25px;font-size:1.2rem}
+.article summary::-webkit-details-marker{display:none}
+.article summary:hover{background:#fcfaf6}
+.num{flex:none;width:42px;height:42px;border:1px solid #d8c69f;border-radius:50%;display:grid;place-items:center;color:#8c6c32;font:700 .85rem Arial,sans-serif}
+.article-title{flex:1}
+.chevron{color:#98783e;font:1.3rem Arial,sans-serif;transition:transform .2s}
+.article[open] .chevron{transform:rotate(180deg)}
+.article-content{padding:0 28px 24px 85px}
+.article-content p{margin:0 0 12px}
+.article-content p:last-child{margin-bottom:0}
+.article-content ul{padding-left:20px;margin:8px 0}
+.callout{margin:38px 0 0;background:#eae3d5;border-left:4px solid var(--gold);padding:22px 25px;border-radius:0 8px 8px 0}
+.callout strong{display:block;font-size:1.1rem;margin-bottom:4px}
+footer{background:var(--navy);color:#cbd4df;text-align:center;padding:30px 20px;font: .82rem/1.7 Arial,sans-serif}
+footer strong{color:var(--gold);font-family:Georgia,serif;font-size:1rem}
+@media(max-width:650px){header{padding:17px 20px}.topline{align-items:flex-start;flex-direction:column;gap:12px}nav{gap:13px}.hero{padding:58px 20px}.article summary{padding:17px;gap:12px;font-size:1.05rem}.num{width:36px;height:36px}.article-content{padding:0 18px 20px 65px}main{padding:36px 15px 55px}}
+@media print{header nav{display:none}.hero{padding:35px}.article{break-inside:avoid;box-shadow:none}.article summary{cursor:default}.article:not([open]) .article-content{display:block}footer{background:white;color:#333;border-top:1px solid #ccc}}
+</style>
+</head>
+<body>
+<header>
+  <div class="topline">
+    <div class="brand">Official Group Document</div>
+    <nav aria-label="Main navigation">
+      <a href="#preamble">PREAMBLE</a>
+      <a href="#articles">ARTICLES</a>
+      <a href="#declaration">DECLARATION</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="preamble">
+  <div class="seal" aria-hidden="true">§</div>
+  <div class="eyebrow">Established by the members</div>
+  <h1>Group Chat<br>Constitution</h1>
+  <p>Official Rules and Regulations governing membership, participation, vacations, voting, and the fair operation of the group.</p>
+</section>
+<main>
+  <section class="intro">
+    <h2>Rules of the Group</h2>
+    <p>This constitution sets out the standards and procedures agreed upon by group members. Select any article to read its full provisions.</p>
+  </section>
+  <section id="articles" aria-label="Constitution articles">
+    <details class="article" open>
+      <summary><span class="num">01</span><span class="article-title">Membership and Activity</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>All members are expected to remain active and participate in group activities.</p>
+        <p>Any member who does not play or participate with the group for 5 consecutive days may be removed from the group chat.</p>
+        <p>Before removal, the member should be given a reasonable opportunity to explain their absence.</p>
+      </div>
+    </details>
+    <details class="article">
+      <summary><span class="num">02</span><span class="article-title">Vacations and Extended Absences</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>Members who need to leave for vacation or other personal reasons must request permission from the group.</p>
+        <p>Every vacation request must be discussed and approved through a group vote.</p>
+        <p>Vacations must be considered reasonable by the majority of members.</p>
+        <p>More than 50% of the group members must vote YES for a vacation request to be approved.</p>
+        <p>Members are generally limited to 2–3 approved vacations per calendar year.</p>
+      </div>
+    </details>
+    <details class="article">
+      <summary><span class="num">03</span><span class="article-title">Vacation Approval Procedure</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>The member requesting a vacation must explain why they need to leave, how long they will be gone, and when they expect to return.</p>
+        <p>The group must have a discussion before voting.</p>
+        <p>Whenever reasonably possible, the member requesting the vacation must participate in a group call with everyone before leaving.</p>
+        <p>The purpose of the call is to discuss the absence and make sure everyone is informed.</p>
+      </div>
+    </details>
+    <details class="article">
+      <summary><span class="num">04</span><span class="article-title">Voting Regulations</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>Every member has one vote.</p>
+        <p>No member may vote more than once.</p>
+        <p>More than half of the members must vote YES for a proposal to pass.</p>
+        <p>Members must vote fairly and without pressure from others.</p>
+        <p>Abstaining from a vote does not count as a YES vote.</p>
+      </div>
+    </details>
+    <details class="article">
+      <summary><span class="num">05</span><span class="article-title">Formal Vacation Letters</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>Every member requesting an extended vacation must submit a formal letter explaining their absence.</p>
+        <p>The letter must contain at least one complete, well-developed paragraph.</p>
+        <p>The letter must be written entirely by the member requesting the vacation. AI-generated or AI-written letters are strictly prohibited.</p>
+        <p>All letters must demonstrate excellent grammar, spelling, punctuation, and sentence structure.</p>
+        <p>Submitted letters will be checked using AI-detection software.</p>
+        <p>Members must take responsibility for ensuring that their letters are original and written in their own words.</p>
+        <p>Letters that do not meet these standards may be rejected.</p>
+      </div>
+    </details>
+    <details class="article">
+      <summary><span class="num">06</span><span class="article-title">Fairness and Exceptions</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>Emergencies, family situations, school responsibilities, and unexpected circumstances must be considered separately.</p>
+        <p>No member should be punished for circumstances beyond their control.</p>
+        <p>The group may make exceptions through a majority vote.</p>
+        <p>Every member must be treated equally under this constitution.</p>
+      </div>
+    </details>
+    <details class="article">
+      <summary><span class="num">07</span><span class="article-title">Amendments</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>Any member may propose a change to this constitution.</p>
+        <p>All proposed changes must be discussed before voting.</p>
+        <p>More than 50% of members must approve an amendment for it to become official.</p>
+        <p>No individual member may change the constitution without following the voting procedure.</p>
+      </div>
+    </details>
+    <details class="article" id="declaration">
+      <summary><span class="num">08</span><span class="article-title">Final Declaration</span><span class="chevron">⌄</span></summary>
+      <div class="article-content">
+        <p>Every member is expected to respect this constitution and the decisions made through fair voting. These rules exist to maintain an active, organized, responsible, and fair group where every member has a voice. By remaining in the group chat, members acknowledge that they are expected to follow these regulations.</p>
+        <p>This constitution takes effect once approved by the group.</p>
+      </div>
+    </details>
+  </section>
+  <div class="callout">
+    <strong>Adoption and Effect</strong>
+    This constitution takes effect once approved by the group. All members are expected to respect its rules and the decisions reached through fair voting.
+  </div>
+</main>
+<footer>
+  <strong>Group Chat Constitution</strong><br>
+  Official Rules and Regulations · All members have a voice.
+</footer>
+</body>
+</html>
